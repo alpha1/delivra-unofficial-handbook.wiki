@@ -7,5 +7,8 @@
 |                            |%%memberidchar%%  |                                          |
 |                            |%%email.unsub%%   |Unsubscribe from current account          |
 |                            |%%email.purge%%   |Unsubscribe from ALL accounts             |
+|                            |%%email.confirm%% |Email address to reply to confirm???      |
+
+
 
 
