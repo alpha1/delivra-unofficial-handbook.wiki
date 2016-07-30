@@ -15,7 +15,7 @@ A: Yes and no, I have been told you have to have a preferences link in the email
 Q: The Subscribe form uses input `type="textbox"`...I didn't think that was a valid type?  
 A: It's not, it's a bug or bad coding  
 
-Q: I can't edit an HTML document once uploaded?
+Q: I can't edit an HTML document once uploaded?  
 A: Yep, you can't. Supposedly there is an HTML editor you can ask to have turned on, but they will try to push you not to as it is unsupported.
 
 Q: What are categories?  
@@ -38,11 +38,11 @@ Partner Emails
   
 You may not want to show all five of those options in the same group. But with categories you can have two category fields on a subscribe form, one category field for newsletters and one for all other emails in which case your first field, you would select only the three newsletters, and the second category field could have one or both of the remaining options.
 
-Q: How do categories differ from Custom Fields?
+Q: How do categories differ from Custom Fields?  
 A: Custom fields can be used in merge tags inside of To lines, subjects and emails and can be used to customize the content in an email built using the drag and drop editor. Categories 
 Custom fields are limited in number (More are available for an additional fee)
 
-Q: How do categories differ from Segments?
+Q: How do categories differ from Segments?  
 A: Categories are simplier to use (Subscribe and unsubscribe) and don't use custom fields to store data. Each category also stores a subscribe and unsubscribe data per subscriber.  
 Categories create a segment automatically.  
 Categories can be used when creating a custom segment (Both IN CATEGORY and NOT IN CATEGORY)
