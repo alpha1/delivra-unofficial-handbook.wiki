@@ -36,6 +36,15 @@ A: Custom fields can be used in merge tags inside of To lines, subjects and emai
 Custom fields are limited in number (More are available for an additional fee)
 
 Q: How do categories differ from Segments?  
-A: Categories are simplier to use (Subscribe and unsubscribe) and don't use custom fields to store data. Each category also stores a subscribe and unsubscribe data per subscriber.  
+A: Categories are simpler to use (Subscribe and unsubscribe) and don't use custom fields to store data. Each category also stores a subscribe and unsubscribe data per subscriber.  
 Categories create a segment automatically.  
 Categories can be used when creating a custom segment (Both IN CATEGORY and NOT IN CATEGORY)
+
+Q: My Test Emails are coming in with random names, emails, and other subscriber data, what gives? 
+A: Delivra sends tests (both content tests and mail tests) using a random subscriber's information, so you can see how 
+
+Q: What whitelabeling offerings are there?  
+A: Accounts can be whitelabeled but the service is extremely limited and is similar to Mailchimp, rather than full white labeling offered by companies like Sendgrid. 
+- SPF records can be set to include ne16.com domain.  
+- Delivra support can provide DKIM keys for your domain. You must contact support to check the records.  
+- You should enable DMARC for your domain(s).  
