@@ -1,6 +1,6 @@
 Delivra comes with 63 build in fields - several reserved for usage and many open to be changed. Additional fields can be purchased. 
 
-Built in Fields
+###Built in Fields
 
 | Fieldname  | Database Name     | Merge Tag    | Field Type           |
 |------------|-------------------|--------------|----------------------|
@@ -22,3 +22,16 @@ Built in Fields
 |User ID     |userid_            |              |Text                  |
 |Additional_ |additional_        |              |Long Text             |
 |Birthday    |birthday           |              |Date/Time             |
+
+###Available Custom Fields
+
+| Default Fieldname  | Database Name     | Merge Tag    | Field Type           |
+|--------------------|-------------------|--------------|----------------------|
+|                    |                   |              |                      |
+|                    |                   |              |                      |
+|                    |                   |              |                      |
+|                    |                   |              |                      |
+|                    |                   |              |                      |
+|                    |                   |              |                      |
+|                    |                   |              |                      |
+|                    |                   |              |                      |
