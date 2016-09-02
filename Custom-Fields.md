@@ -24,14 +24,59 @@ Delivra comes with 63 build in fields - several reserved for usage and many open
 |Birthday    |birthday           |              |Date/Time             |
 
 ###Available Custom Fields
+| Field Type            | Count |
+|-----------------------|-------|
+|Text - 200 Characters  |11     |
+|Text - 1000 Characters |7      |
+|Decimal                |5      |
+|Integer                |5      |
+|Unicode Text           |10     |
+|Date/Time              |6      |
+|**Total**              |44     |
 
 | Default Fieldname  | Database Name     | Merge Tag    | Field Type           |
 |--------------------|-------------------|--------------|----------------------|
-|                    |                   |              |                      |
-|                    |                   |              |                      |
-|                    |                   |              |                      |
-|                    |                   |              |                      |
-|                    |                   |              |                      |
-|                    |                   |              |                      |
-|                    |                   |              |                      |
-|                    |                   |              |                      |
+|                    |comment_           |              |Text - 1000 Characters|
+|                    |comment2_          |              |Text - 1000 Characters|
+|                    |comment3_          |              |Text - 1000 Characters|
+|                    |comment4_          |              |Text - 1000 Characters|
+|                    |comment5_          |              |Text - 1000 Characters|
+|                    |comment6_          |              |Text - 1000 Characters|
+|                    |comment7_          |              |Text - 1000 Characters|
+|                    |decimal1_          |              |Decimal               |
+|                    |decimal2_          |              |Decimal               |
+|                    |decimal3_          |              |Decimal               |
+|                    |decimal4_          |              |Decimal               |
+|                    |decimal5_          |              |Decimal               |
+|                    |number1_           |              |Integer               |
+|                    |number2_           |              |Integer               |
+|                    |number3_           |              |Integer               |
+|                    |number4_           |              |Integer               |
+|                    |number5_           |              |Integer               |
+|                    |text1_             |              |Text - 200 Characters |
+|                    |text2_             |              |Text - 200 Characters |
+|                    |text3_             |              |Text - 200 Characters |
+|                    |text4_             |              |Text - 200 Characters |
+|                    |text5_             |              |Text - 200 Characters |
+|                    |text6_             |              |Text - 200 Characters |
+|                    |text7_             |              |Text - 200 Characters |
+|                    |text8_             |              |Text - 200 Characters |
+|                    |text9_             |              |Text - 200 Characters |
+|                    |text10_            |              |Text - 200 Characters |
+|                    |text11_            |              |Text - 200 Characters |
+|                    |unicodetext1       |              |Unicode Text          |
+|                    |unicodetext2       |              |Unicode Text          |
+|                    |unicodetext3       |              |Unicode Text          |
+|                    |unicodetext4       |              |Unicode Text          |
+|                    |unicodetext5       |              |Unicode Text          |
+|                    |unicodetext6       |              |Unicode Text          |
+|                    |unicodetext7       |              |Unicode Text          |
+|                    |unicodetext8       |              |Unicode Text          |
+|                    |unicodetext9       |              |Unicode Text          |
+|                    |unicodetext10      |              |Unicode Text          |
+|                    |userdate_          |              |Date/Time             |
+|                    |userdate1_         |              |Date/Time             |
+|                    |userdate2_         |              |Date/Time             |
+|                    |userdate3_         |              |Date/Time             |
+|                    |userdate4_         |              |Date/Time             |
+|                    |userdate5_         |              |Date/Time             |
