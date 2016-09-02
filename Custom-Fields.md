@@ -1,4 +1,4 @@
-Delivra comes with 63 build in fields - several reserved for usage and many open to be changed. Additional fields can be purchased. 
+Delivra comes with 63 build in fields - several reserved for usage and may be limited in the changes that can be made.  Unlike most providers, custom fields cannot be added or removed, only hidden from the admin interface (when editing a subscriber). Additional fields can be purchased, cost unknown.
 
 ###Built in Fields
 
