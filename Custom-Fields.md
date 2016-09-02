@@ -24,6 +24,7 @@ Delivra comes with 63 build in fields - several reserved for usage and many open
 |Birthday    |birthday           |              |Date/Time             |
 
 ###Available Custom Fields
+Here is how many of each custom field type you get.
 | Field Type            | Count |
 |-----------------------|-------|
 |Text - 200 Characters  |11     |
@@ -32,11 +33,12 @@ Delivra comes with 63 build in fields - several reserved for usage and many open
 |Integer                |5      |
 |Unicode Text           |10     |
 |Date/Time              |6      |
+|Long Text              |1      |
 |**Total**              |44     |
 
 | Default Fieldname  | Database Name     | Merge Tag    | Field Type           |
 |--------------------|-------------------|--------------|----------------------|
-|                    |comment_           |              |Text - 1000 Characters|
+|                    |comment_           |              |Long Text             |
 |                    |comment2_          |              |Text - 1000 Characters|
 |                    |comment3_          |              |Text - 1000 Characters|
 |                    |comment4_          |              |Text - 1000 Characters|
