@@ -14,9 +14,9 @@ Built in Fields
 |Company Size|profilecompanysize_|              |Text                  |
 |Industry    |profileindustry_   |              |Text                  |
 |Department  |profiledept_       |              |Text                  |
-|First Name  |FirstName_         |              |Text                  |
-|Last Name   |LastName_          |              |Text                  |
-|Full Name   |FullName_          |              |Text                  |
+|First Name  |FirstName_         |%%FirstName_%%|Text                  |
+|Last Name   |LastName_          |%%LastName_%% |Text                  |
+|Full Name   |FullName_          |%%FullName_%% |Text                  |
 |Title       |profiletitle_      |              |Text                  |
 |Source      |Source_            |              |Text - 200 characters |
 |User ID     |userid_            |              |Text                  |
