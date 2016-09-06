@@ -1,4 +1,3 @@
-#FAQ 
 Q: I have multiple accounts, and contacts that will be in multiple accounts. Will I be billed for each contact for each time they appear in an account?  
 A: Yes - emails are unique to an account, so if one email is in 3 accounts, you will be billed as having three emails.
 
