@@ -1,0 +1,1 @@
+Delivra automatically applies google analytics tags to all urls (this can be turned off in the footer settings)
