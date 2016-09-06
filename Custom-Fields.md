@@ -1,5 +1,7 @@
 Delivra comes with 63 build in fields - several reserved for usage and may be limited in the changes that can be made.  Unlike most providers, custom fields cannot be added or removed, only hidden from the admin interface (when editing a subscriber). Additional fields can be purchased, cost unknown.
 
+- Fields must be visible ("Hide this field from account admins" unchecked) to be able to be added to a segment.
+
 ###Built in Fields
 
 | Fieldname  | Database Name     | Merge Tag    | Field Type           |
