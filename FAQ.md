@@ -48,3 +48,6 @@ A: Accounts can be whitelabeled but the service is extremely limited and is simi
 - SPF records can be set to include ne16.com domain.  
 - Delivra support can provide DKIM keys for your domain. You must contact support to check the records.  
 - You should enable DMARC for your domain(s).  
+
+Q: I need help with design, how much will it cost me?  
+A: As of 9/6/2016, The rate for design is $150 an hour. We are not sure if they will bill for less than an hour's work, or how they divide up an hour when billing.
