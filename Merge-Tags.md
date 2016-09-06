@@ -9,6 +9,7 @@
 |                               |%%email.unsub%%   |Unsubscribe from current account             |
 |                               |%%email.purge%%   |Unsubscribe from ALL accounts                |
 |                               |%%email.confirm%% |Email address to reply to confirm???         |
+|                               |                  |Subject Line                                 |
 |  ~~Online Version~~           |~~`http://editor.ne16.com/vo/?FileID=[[FileID]]&m=%%merge members_.memberidguid_%%&MailID=%%merge outmail.messageid%%&listid=%%merge lists_.listid_%%`~~ |~~Online Version (For users using ne16.com domain~~      |
 |  Online Version w/ Click Tracking |`http://editor.ne16.com/vo/?FileID=[[FileID]]&m=[members_.memberidguid_]&MailID=[outmail.messageid]&ListID=[lists_.listid_]` |Online Version (For users using ne16.com domain      |
 | Forward to a friend           | `http://editor.ne16.com/vo/Forward.aspx?FileID=[[FileID]]&m=%%MemberIDGuid_%%&messageid=%%outmail.messageid%%&ListID=%%merge lists_.listid_%%`    | Create a url, from which the subscriber can forward an email to multiple friends, change the subject line, and add additional comments |
